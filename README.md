@@ -2,7 +2,7 @@
 
 ## Object Oriented Group Project
 
-![Dancing Man](<img width="900" height="500" alt="winScreen" src="https://github.com/user-attachments/assets/47970d2c-a344-4180-ba97-d78158598fe3" />)
+![Dancing Man](<img width="900" height="499" alt="ManDancing" src="https://github.com/user-attachments/assets/c74cdf62-1d18-470c-b5df-6e4666f35969" />)
 
 [Link to Source Code](https://github.com/EmilyYang728/GroupProject.git)
 
