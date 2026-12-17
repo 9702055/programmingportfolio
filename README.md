@@ -1,3 +1,12 @@
+## Programming Portfolio
+## Object Oriented Group Project
+
+![Dancing Man](<img width="901" height="500" alt="DancingMan" src="https://github.com/user-attachments/assets/a95a022d-9a3c-49c3-8819-ae12be9c46fd" />)
+
+[Link to Source Code](https://github.com/EmilyYang728/GroupProject.git)
+
+[Dancing Man is a ripoff of the classic game Hang Man. Use the keyboard once the game has started to guess letters of the word! If you get 7 wrong guesses then you lose and have the option to play again.]
+
 ## OOP Calculator for Programming 1
 
 ![Calculator](images/Calc.png)
