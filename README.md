@@ -1,4 +1,5 @@
 ## Programming Portfolio
+
 ## Object Oriented Group Project
 
 ![Dancing Man](<img width="900" height="500" alt="startScreen" src="https://github.com/user-attachments/assets/d0ca0bae-8597-4a1e-8d39-894ea80e455c" />)
