@@ -1,7 +1,7 @@
 ## Programming Portfolio
 ## Object Oriented Group Project
 
-![Dancing Man](<img width="901" height="500" alt="DancingMan" src="https://github.com/user-attachments/assets/a95a022d-9a3c-49c3-8819-ae12be9c46fd" />)
+![Dancing Man](<img width="901" height="500" alt="DancingMan" src="https://github.com/user-attachments/assets/e4fcc7c1-745f-4d88-af68-b3fe34c2b5ce" />)
 
 [Link to Source Code](https://github.com/EmilyYang728/GroupProject.git)
 
