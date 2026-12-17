@@ -5,7 +5,7 @@
 
 [Link to Source Code](https://github.com/EmilyYang728/GroupProject.git)
 
-[Dancing Man is a ripoff of the classic game Hang Man. Use the keyboard once the game has started to guess letters of the word! If you get 7 wrong guesses then you lose and have the option to play again.]
+Dancing Man is a ripoff of the classic game Hang Man. Use the keyboard once the game has started to guess letters of the word! If you get 7 wrong guesses then you lose and have the option to play again. If you guess all of the letters of the word then you win and will get the option to play again!
 
 ## OOP Calculator for Programming 1
 
